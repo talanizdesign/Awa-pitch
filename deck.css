@@ -26,6 +26,7 @@ b{font-weight:600}
 /* 1 hook: the logo on top, Awa in big */
 .s-hook{align-items:center;justify-content:center;text-align:center}
 .s-hook .mark{width:280px;height:280px;margin-bottom:24px}
+.s-hook .meta{margin-top:40px;font-size:32px;color:var(--ink2)}
 .s-hook h1{font-weight:700;font-size:380px;line-height:.9;letter-spacing:-.04em}
 
 /* 2 what Awa does */
