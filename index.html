@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Awa · Pitch · Teresa Alaniz</title>
+<meta name="description" content="Awa: how do your apps make you feel? A 5-minute pitch by Teresa Alaniz.">
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="deck.css?v=1">
+</head>
+<body>
+<main class="stage" id="stage" aria-live="polite">
+
+  <!-- 1 · Title -->
+  <section class="slide s-title" aria-label="Awa">
+    <svg class="mark" viewBox="207 59 610 610" aria-hidden="true"><use href="#awa-mark"/></svg>
+    <h1>Awa</h1>
+    <p class="lead">How do your apps make you feel?</p>
+    <p class="meta">Teresa Alaniz · Vibe Coding Amsterdam · 9 December 2026</p>
+  </section>
+
+  <!-- 2 · The shift -->
+  <section class="slide s-questions" aria-label="Three questions">
+    <p class="kicker">When we choose an app, we ask</p>
+    <ol class="questions">
+      <li>What does it do?</li>
+      <li>What does it cost?</li>
+      <li class="next">How does it make me feel?</li>
+    </ol>
+  </section>
+
+  <!-- 3 · Same minutes -->
+  <section class="slide s-minutes" aria-label="Same minutes, different feelings">
+    <h2>Same phone. Same minutes.<br>Very different feelings.</h2>
+    <div class="pair">
+      <div class="card good"><span class="dot"></span><h3>Calm</h3><p>Top of the list of apps people were happy to spend time in</p></div>
+      <div class="card bad"><span class="dot"></span><h3>Candy Crush</h3><p><b>71%</b> regretted their time in it</p></div>
+      <div class="card bad"><span class="dot"></span><h3>Facebook</h3><p><b>64%</b> regretted their time in it</p></div>
+    </div>
+    <p class="source">Moment and Time Well Spent, about 200,000 iPhone users, 2017</p>
+  </section>
+
+  <!-- 4 · The gap -->
+  <section class="slide s-gap" aria-label="The gap">
+    <div class="gap">
+      <div class="side"><p class="label">Screen Time</p><p class="big">counts your minutes</p></div>
+      <div class="bridge" aria-hidden="true"><span></span><b>?</b><span></span></div>
+      <div class="side"><p class="label">Health app</p><p class="big">logs your mood</p></div>
+    </div>
+    <h2 class="center">Nothing connects the two.</h2>
+  </section>
+
+  <!-- 5 · Awa -->
+  <section class="slide s-awa" aria-label="How Awa works">
+    <div class="awa-head"><svg class="mark sm" viewBox="207 59 610 610" aria-hidden="true"><use href="#awa-mark"/></svg><h2>Awa</h2></div>
+    <ol class="steps">
+      <li><span class="n">1</span><h3>Log</h3><p>Pick an app.<br>Say how it made you feel.</p></li>
+      <li><span class="n">2</span><h3>See</h3><p>Your feelings,<br>app by app.</p></li>
+      <li><span class="n">3</span><h3>Decide</h3><p>Which apps leave you calm, and which leave you tired.</p></li>
+    </ol>
+    <p class="note">No reminders. No streaks. Your logs are yours, stored in the EU.</p>
+  </section>
+
+  <!-- 6 · How I built it -->
+  <section class="slide s-build" aria-label="How I built it">
+    <p class="kicker">I'm a designer, not a developer</p>
+    <div class="flowline">
+      <div class="node"><h3>Figma</h3><p>the design</p></div>
+      <span class="arrow" aria-hidden="true"></span>
+      <div class="node"><h3>Claude Code</h3><p>the build</p></div>
+      <span class="arrow" aria-hidden="true"></span>
+      <div class="node"><h3>iPhone</h3><p>on TestFlight</p></div>
+    </div>
+    <ul class="chips"><li>React Native</li><li>Expo</li><li>Supabase, EU</li></ul>
+    <p class="rule">One rule: <b>Figma is the source of truth.</b></p>
+  </section>
+
+  <!-- 7 · The question -->
+  <section class="slide s-dark" aria-label="A question for you">
+    <h2 class="huge">Do you know how your app makes people feel?</h2>
+  </section>
+
+  <!-- 8 · For companies -->
+  <section class="slide s-company" aria-label="Awa for companies">
+    <p class="kicker">The second side of Awa</p>
+    <h2>How people feel about your app</h2>
+    <ul class="ticks">
+      <li>Anonymous</li>
+      <li>Only people who choose to share</li>
+      <li>Only groups of 50 or more</li>
+    </ul>
+  </section>
+
+  <!-- 9 · Hypothesis -->
+  <section class="slide s-hypo" aria-label="Hypothesis">
+    <p class="kicker">Not out of the blue</p>
+    <p class="cred">PhD on how products make people feel, University of Padova<br>Author of <i>Emotion-Driven Innovation</i> (Springer, 2024)</p>
+    <blockquote>My hypothesis: people will start choosing apps by how they make them feel.</blockquote>
+    <p class="lead">Awa is how I'm going to find out.</p>
+  </section>
+
+  <!-- 10 · Ask -->
+  <section class="slide s-ask" aria-label="Try Awa">
+    <h2>Try Awa. Tell me how your app makes people feel.</h2>
+    <div class="codes">
+      <figure><div class="qr" data-link="testflight"></div><figcaption><b>Try Awa on iPhone</b><span data-show="testflight">TestFlight</span></figcaption></figure>
+      <figure><div class="qr" data-link="site"></div><figcaption><b>Join the waiting list</b><span>getawa.app</span></figcaption></figure>
+    </div>
+    <p class="thanks">Thank you · Teresa Alaniz</p>
+  </section>
+
+</main>
+
+<div class="bar" aria-hidden="true"><span id="progress"></span></div>
+<p class="count" id="count" aria-hidden="true"></p>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="awa-mark"><g stroke="#D6CFC7" stroke-linecap="round"><path d="M512 247.2V97.2" stroke-width="3"/><path d="M559.15 282.35L629.875 159.875" stroke-width="3.45"/><path d="M593.65 316.85L743.035 230.6" stroke-width="3.45"/><path d="M606.3 364H729.3" stroke-width="3"/><path d="M593.65 411.15L743.035 497.4" stroke-width="3.45"/><path d="M559.15 445.65L629.875 568.125" stroke-width="3.45"/><path d="M512 458.3V608.3" stroke-width="3"/><path d="M464.85 445.65L394.125 568.125" stroke-width="3.45"/><path d="M430.35 411.15L280.965 497.4" stroke-width="3.45"/><path d="M399.25 364H276.25" stroke-width="3"/><path d="M430.35 316.85L280.965 230.6" stroke-width="3.45"/><path d="M464.85 282.35L394.125 159.875" stroke-width="3.45"/></g><circle cx="512" cy="97.2" r="32.2" fill="#72B172"/><circle cx="629.875" cy="159.875" r="25.3" fill="#FF9E7D"/><circle cx="743.035" cy="230.6" r="25.3" fill="#5B7D60"/><circle cx="747.75" cy="364" r="32.2" fill="#65A0FE"/><circle cx="743.035" cy="497.4" r="25.3" fill="#E67E73"/><circle cx="629.875" cy="568.125" r="25.3" fill="#72B172"/><circle cx="512" cy="630.8" r="32.2" fill="#FF9E7D"/><circle cx="394.125" cy="568.125" r="25.3" fill="#5B7D60"/><circle cx="280.965" cy="497.4" r="25.3" fill="#E67E73"/><circle cx="276.25" cy="364" r="32.2" fill="#72B172"/><circle cx="280.965" cy="230.6" r="25.3" fill="#65A0FE"/><circle cx="394.125" cy="159.875" r="25.3" fill="#FF9E7D"/></g></defs></svg>
+
+<script type="module" src="deck.js?v=1"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+import {toQR} from './vendor/toqr.mjs';
+
+// The two links shown as QR codes on the last slide. Paste the TestFlight public link here when it exists.
+const LINKS = {
+  site: 'https://getawa.app',
+  testflight: '',   // e.g. 'https://testflight.apple.com/join/XXXXXXXX'
+};
+
+// QR codes, drawn as SVG
+function qrSvg(text){
+  const m = toQR(text, 0), n = Math.sqrt(m.length), q = 2;   // ECLevel.M, 2-module quiet zone inside the white tile
+  let d = '';
+  for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) if (m[y * n + x]) d += `M${x + q} ${y + q}h1v1h-1z`;
+  return `<svg viewBox="0 0 ${n + q * 2} ${n + q * 2}" shape-rendering="crispEdges" role="img" aria-label="QR code for ${text}"><path d="${d}" fill="#1F4080"/></svg>`;
+}
+document.querySelectorAll('.qr').forEach(el => {
+  const url = LINKS[el.dataset.link];
+  if (url) el.innerHTML = qrSvg(url);
+  else { el.classList.add('empty'); el.textContent = 'TestFlight link coming soon'; }
+});
+
+// Slides: arrows, space, Page Up/Down (presentation clickers), click, swipe. F = full screen.
+const slides = [...document.querySelectorAll('.slide')], stage = document.getElementById('stage');
+let i = Math.min(slides.length - 1, Math.max(0, (parseInt(location.hash.slice(1)) || 1) - 1));
+function show(k){
+  i = Math.max(0, Math.min(slides.length - 1, k));
+  slides.forEach((s, j) => { s.classList.toggle('on', j === i); s.setAttribute('aria-hidden', j !== i); });
+  document.body.classList.toggle('dark', slides[i].classList.contains('s-dark'));
+  document.getElementById('progress').style.width = ((i + 1) / slides.length * 100) + '%';
+  document.getElementById('count').textContent = `${i + 1} / ${slides.length}`;
+  history.replaceState(null, '', '#' + (i + 1));
+}
+function fit(){ stage.style.setProperty('--k', Math.min(innerWidth / 1600, innerHeight / 900)); }
+addEventListener('resize', fit); fit(); show(i);
+
+addEventListener('keydown', e => {
+  if (['ArrowRight', 'ArrowDown', 'PageDown', ' ', 'Enter'].includes(e.key)){ e.preventDefault(); show(i + 1); }
+  else if (['ArrowLeft', 'ArrowUp', 'PageUp', 'Backspace'].includes(e.key)){ e.preventDefault(); show(i - 1); }
+  else if (e.key === 'Home') show(0);
+  else if (e.key === 'End') show(slides.length - 1);
+  else if (e.key === 'f' || e.key === 'F'){ document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen?.(); }
+});
+addEventListener('click', e => show(i + (e.clientX > innerWidth / 3 ? 1 : -1)));
+let x0 = null;
+addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, {passive: true});
+addEventListener('touchend', e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) show(i + (dx < 0 ? 1 : -1)); x0 = null; });
