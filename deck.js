@@ -3,7 +3,7 @@ import {toQR} from './vendor/toqr.mjs';
 // The two links shown as QR codes on the last slide. Paste the TestFlight public link here when it exists.
 const LINKS = {
   site: 'https://getawa.app',
-  testflight: '',   // e.g. 'https://testflight.apple.com/join/XXXXXXXX'
+  testflight: 'https://testflight.apple.com/join/CNtmHU6g',
 };
 
 // QR codes, drawn as SVG
