@@ -88,23 +88,24 @@
   <section class="slide s-edges" aria-label="What works and what doesn't">
     <p class="kicker">My process</p>
     <h2>What works, and what doesn't</h2>
-    <div class="wd">
-      <div class="col g">
-        <p class="hd">What works</p>
-        <p class="sub">Giving the AI context, in layers</p>
-        <ul>
-          <li><b>Design system</b> in Figma, made with Claude through the Figma MCP. Tokens in Figma and in the code</li>
-          <li><b>DESIGN.md</b>: what tokens can't say. Colour meaning, components, product rules</li>
-          <li><b>Skills</b>: intent, rules, accessibility. awa-design-audit checks code and Figma</li>
-          <li><b>My research</b>: the emotions and copy, in one content source</li>
-        </ul>
-        <p class="res">Every new screen is checked against these rules, including WCAG 2.2 AA.</p>
+    <div class="p6">
+      <div class="works">
+        <p class="hd g">What works <span>Giving the AI context, in layers</span></p>
+        <ol class="layers">
+          <li style="--i:0"><b>Design system</b><span>Made in Figma with Claude, through the Figma MCP. Tokens in Figma and in the code</span></li>
+          <li style="--i:1"><b>DESIGN.md</b><span>What tokens can't say: colour meaning, components, product rules</span></li>
+          <li style="--i:2"><b>Skills</b><span>Intent, rules, accessibility. awa-design-audit checks code and Figma</span></li>
+          <li style="--i:3"><b>My research</b><span>The emotions and copy, in one content source</span></li>
+        </ol>
+        <div class="into"><span class="ai">Claude Code</span><span class="arr"></span><span class="out">Every new screen checked against the rules, including WCAG 2.2 AA</span></div>
       </div>
-      <div class="col c">
-        <p class="hd">What doesn't</p>
-        <p class="sub">Vibe coding before the user flows were clear</p>
-        <p class="txt">The AI builds screens fast, but it can't decide the flow for me. I had to stop, sketch the user flows, and only then give them to the AI.</p>
-        <p class="res">Now the flow comes first, then the code.</p>
+      <div class="doesnt">
+        <p class="hd c">What doesn't <span>Vibe coding before the flows were clear</span></p>
+        <p class="lbl">Before</p>
+        <div class="chain bad"><span>Idea</span><i></i><span>Prompt</span><i></i><span>Screens</span><i></i><span class="x">Stuck</span></div>
+        <p class="lbl">Now</p>
+        <div class="chain good"><span>User flows</span><i></i><span>Sketch</span><i></i><span>AI</span><i></i><span>Code</span></div>
+        <p class="txt">The AI builds screens fast, but it can't decide the flow for me. I had to stop, sketch the flows, and only then give them to the AI.</p>
       </div>
     </div>
   </section>
@@ -113,26 +114,22 @@
   <section class="slide s-new" aria-label="New for me">
     <p class="kicker">New for me</p>
     <h2>Backend and publishing</h2>
-    <div class="nf">
-      <div>
-        <p class="hd"><span class="dot g"></span>Backend <em>in use today</em></p>
-        <dl>
-          <dt>Supabase, EU region</dt><dd>Accounts and logs in the EU. Each person can only see their own data.</dd>
-          <dt>Email accounts</dt><dd>Sign up and password resets with a 6-digit code in the app. No links.</dd>
-          <dt>Works offline</dt><dd>Changes wait on the phone and are sent when there's internet again.</dd>
-          <dt>Supabase views</dt><dd>Companies only see anonymous totals, from groups of 50 or more.</dd>
-          <dt>Resend · Cloudflare</dt><dd>Emails sent from getawa.app, the domain, and hello@getawa.app.</dd>
-        </dl>
-      </div>
-      <div>
-        <p class="hd"><span class="dot b"></span>Publishing <em>in testing</em></p>
-        <dl>
-          <dt>Expo EAS</dt><dd>Builds the app in the cloud and sends each build to App Store Connect.</dd>
-          <dt>TestFlight</dt><dd>Awa is in testing now, before it opens to more testers.</dd>
-          <dt>App Store review</dt><dd>The next step, after testing.</dd>
-        </dl>
-      </div>
+    <p class="row-h"><span class="dot g"></span>Backend <em>in use today</em></p>
+    <div class="arch">
+      <div class="box"><b>Awa on iPhone</b><span>Sign in with a 6-digit code, no links. Works offline: changes wait and sync later</span></div>
+      <span class="link"></span>
+      <div class="box hub"><b>Supabase · EU</b><span>Accounts and logs. Each person sees only their own data</span></div>
+      <span class="link"></span>
+      <div class="box"><b>Company views</b><span>Anonymous totals only, from groups of 50 or more</span></div>
     </div>
+    <div class="side"><span class="chip"><b>Resend</b> emails from getawa.app</span><span class="chip"><b>Cloudflare</b> domain and hello@getawa.app</span></div>
+    <p class="row-h"><span class="dot b"></span>Publishing <em>in testing</em></p>
+    <ol class="pipe">
+      <li class="done"><span class="st"></span><b>Expo EAS</b><span>Builds in the cloud</span></li>
+      <li class="done"><span class="st"></span><b>App Store Connect</b><span>Each build is sent here</span></li>
+      <li class="now"><span class="st"></span><b>TestFlight</b><span>Testing now</span></li>
+      <li class="next"><span class="st"></span><b>App Store review</b><span>Next step</span></li>
+    </ol>
   </section>
 
   <!-- 8 · Ask -->
