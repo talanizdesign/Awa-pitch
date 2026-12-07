@@ -89,11 +89,17 @@ b{font-weight:600}
 .uses b{font-weight:700}
 .pill{display:inline-block;font-weight:700;font-size:24px;padding:6px 18px;border-radius:128px;background:var(--navy);color:#fff;margin-right:10px;vertical-align:3px}
 
-/* 6 edges */
+/* 6 what works, what doesn't */
 .s-edges h2{margin-bottom:48px}
-.broke{list-style:none;padding:0;margin:0}
-.broke li{font-size:38px;line-height:1.3;padding-left:56px;position:relative;margin-bottom:30px}
-.broke li::before{content:"";position:absolute;left:0;top:14px;width:26px;height:26px;border-radius:50%;background:var(--coral)}
+.wd{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.wd .col{border-radius:28px;padding:40px 44px}
+.wd .g{background:#E3F0E1}.wd .c{background:#FBE3DF}
+.wd .hd{font-weight:700;font-size:40px;margin-bottom:22px}
+.wd .g .hd{color:#4E8A4E}.wd .c .hd{color:#C2584D}
+.wd ul{list-style:none;margin:0;padding:0}
+.wd li{font-size:34px;line-height:1.3;padding-left:40px;position:relative;margin-bottom:22px}
+.wd li::before{content:"";position:absolute;left:0;top:14px;width:18px;height:18px;border-radius:50%}
+.wd .g li::before{background:var(--green)}.wd .c li::before{background:var(--coral)}
 
 /* 5 ask */
 .s-ask h2{font-size:72px}
