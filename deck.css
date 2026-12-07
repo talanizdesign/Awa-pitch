@@ -66,17 +66,34 @@ b{font-weight:600}
 .lnode b{display:block;font-weight:600;font-size:25px}
 .lnode span{display:block;font-size:19px;color:var(--ink2);margin-top:3px}
 
-/* 4 traction */
-.cols{display:grid;grid-template-columns:1fr 1fr;gap:40px}
-.panel{background:rgba(255,255,255,.75);border-radius:24px;padding:44px 48px}
-.stats{list-style:none;padding:0;margin:0}
-.stats li{font-size:32px;margin-bottom:18px}
-.stats b{font-weight:700;font-size:56px;margin-right:12px}
-.status{margin-top:20px;font-size:28px}
+/* 5 traction */
+.s-traction{padding-top:64px;padding-bottom:64px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-bottom:32px}
+.kpis div{background:rgba(255,255,255,.75);border-radius:24px;padding:24px 32px}
+.kpis b{display:block;font-weight:700;font-size:84px;line-height:1;letter-spacing:-.02em}
+.kpis span{display:block;font-size:26px;margin-top:8px;color:var(--ink2)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.panel{background:rgba(255,255,255,.75);border-radius:24px;padding:32px 40px}
+.bars{display:flex;align-items:flex-end;gap:28px;height:230px;padding-top:36px;margin-bottom:40px}
+.bars .b{flex:1;position:relative;height:calc(var(--v) / 67 * 190px);background:var(--blue7);border-radius:12px 12px 4px 4px;min-height:8px}
+.bars .b.now{background:var(--blue3)}
+.bars i{position:absolute;left:0;right:0;top:-38px;text-align:center;font-style:normal;font-weight:700;font-size:28px}
+.bars span{position:absolute;left:-10px;right:-10px;bottom:-40px;text-align:center;font-size:22px;color:var(--ink2)}
+.vs{margin-top:8px}
+.vs .row{display:grid;grid-template-columns:150px 1fr 170px;align-items:center;gap:18px;margin-bottom:22px}
+.vs .nm{font-weight:600;font-size:30px}
+.vs .track{height:26px;border-radius:13px;background:rgba(230,126,115,.35);overflow:hidden}
+.vs .fill{display:block;height:100%;background:var(--green)}
+.vs b{font-weight:700;font-size:28px}
+.small{font-size:24px;line-height:1.4;margin-top:10px;color:var(--ink2)}
+.small b{color:var(--navy)}
 .pill{display:inline-block;font-weight:700;font-size:24px;padding:6px 18px;border-radius:128px;background:var(--navy);color:#fff;margin-right:10px;vertical-align:3px}
+
+/* 6 edges */
+.s-edges h2{margin-bottom:48px}
 .broke{list-style:none;padding:0;margin:0}
-.broke li{font-size:30px;line-height:1.3;padding-left:44px;position:relative;margin-bottom:26px}
-.broke li::before{content:"";position:absolute;left:0;top:10px;width:22px;height:22px;border-radius:50%;background:var(--coral)}
+.broke li{font-size:38px;line-height:1.3;padding-left:56px;position:relative;margin-bottom:30px}
+.broke li::before{content:"";position:absolute;left:0;top:14px;width:26px;height:26px;border-radius:50%;background:var(--coral)}
 
 /* 5 ask */
 .s-ask h2{font-size:72px}
