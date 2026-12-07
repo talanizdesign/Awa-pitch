@@ -83,7 +83,9 @@ b{font-weight:600}
 .v .pct{font-weight:700;font-size:96px;line-height:1;margin-top:18px}
 .v.g .pct{color:#4E8A4E}.v.c .pct{color:#C2584D}
 .v .t{font-size:26px;margin-top:8px}
-.foot{font-size:28px;margin-top:30px;color:var(--ink2)}
+.uses{margin-top:28px}
+.uses p{font-size:30px;line-height:1.3;margin-bottom:12px}
+.uses b{font-weight:700}
 .pill{display:inline-block;font-weight:700;font-size:24px;padding:6px 18px;border-radius:128px;background:var(--navy);color:#fff;margin-right:10px;vertical-align:3px}
 
 /* 6 edges */
