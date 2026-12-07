@@ -48,19 +48,25 @@ b{font-weight:600}
 .phone__time{position:absolute;left:0;width:132px;top:21px;text-align:center}
 .phone__island{position:absolute;top:11px;left:50%;width:126px;height:37px;margin-left:-63px;border-radius:999px;background:#000}
 
-/* 3 build */
-.flowline{display:flex;align-items:center;gap:24px}
-.node{flex:1;background:rgba(255,255,255,.75);border-radius:24px;padding:36px 40px}
-.node.hub{background:var(--navy);color:#fff}
-.node.hub p{color:rgba(255,255,255,.85)}
-.node h3{font-weight:700;font-size:48px;white-space:nowrap}
-.node p{margin-top:8px;font-size:26px;color:var(--ink2)}
-.arrow{width:64px;height:4px;background:var(--navy);position:relative;flex:none}
-.arrow::after{content:"";position:absolute;right:-2px;top:-10px;border:12px solid transparent;border-left:18px solid var(--navy);border-right:0}
-.facts{display:flex;gap:96px;margin-top:48px;align-items:flex-start}
-.chips{list-style:none;padding:0;margin:0;display:flex;gap:14px;flex-wrap:wrap}
-.chips li{font-weight:600;font-size:28px;padding:10px 26px;border-radius:128px;background:var(--navy);color:#fff}
-.rule{margin-top:48px;font-size:34px;max-width:1360px}
+/* 4 build: the loop from the portfolio, tools on the left, the live app on the right */
+.s-build{flex-direction:row;align-items:center;justify-content:space-between;gap:60px;padding-top:36px;padding-bottom:36px}
+.loop{position:absolute;inset:0;width:1600px;height:900px;pointer-events:none;overflow:visible}
+.loop path{fill:none;stroke:rgba(31,64,128,.22);stroke-width:2}
+.build-left{position:relative;flex:1;max-width:900px}
+.build-left h2{font-size:64px}
+.intro{margin-top:14px;font-size:24px;line-height:1.4;max-width:860px;color:var(--ink2)}
+.time{margin-top:16px;font-size:24px;font-weight:600}
+.time .pill{font-size:22px}
+.stack{display:grid;grid-template-columns:1fr 1fr;gap:34px 18px;max-width:600px;margin:34px 0 0 60px}
+.lnode{grid-column:1/-1;justify-self:center;width:340px;background:#fff;border:1.5px solid rgba(31,64,128,.16);border-radius:18px;padding:14px 18px;text-align:center}
+.lnode.in{grid-column:auto;width:100%;max-width:270px}
+.lnode[data-node="figma"]{justify-self:end}.lnode[data-node="sheet"]{justify-self:start}
+.lnode.hub{border:2px solid var(--navy);box-shadow:0 14px 34px -22px rgba(0,0,0,.5)}
+.lnode b{display:block;font-weight:600;font-size:25px}
+.lnode span{display:block;font-size:19px;color:var(--ink2);margin-top:3px}
+.phone.sm{position:relative;width:360px;padding:11px;border-radius:58px}
+.phone.sm .phone__screen{width:338px;height:735px;border-radius:47px}
+.phone.sm .phone__app{transform:scale(.8408)}
 
 /* 4 traction */
 .cols{display:grid;grid-template-columns:1fr 1fr;gap:40px}

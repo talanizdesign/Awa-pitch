@@ -45,8 +45,31 @@ addEventListener('click', e => { if (slides[i].hasAttribute('data-noclick')) ret
 // The live app: load it straight away so it is ready by the demo. While you tap in the phone, the keys go to the app;
 // when the mouse leaves the phone, the deck takes the keys back, so the clicker works again.
 document.querySelectorAll('iframe[data-src]').forEach(f => { f.src = f.dataset.src; });
-const phone = document.getElementById('phone');
-if (phone) phone.addEventListener('mouseleave', () => { if (document.activeElement && document.activeElement.tagName === 'IFRAME') document.activeElement.blur(); window.focus(); });
+document.querySelectorAll('.phone').forEach(p => p.addEventListener('mouseleave', () => { if (document.activeElement && document.activeElement.tagName === 'IFRAME') document.activeElement.blur(); window.focus(); }));
+
+// "How it's built": lines between the tools, with small coloured dots travelling along them (as in the portfolio)
+const loop = document.querySelector('.loop');
+function drawLoop(){
+  if (!loop) return;
+  const slide = loop.closest('.slide'), sr = slide.getBoundingClientRect(), k = sr.width / 1600;
+  const at = (id, side) => { const r = slide.querySelector(`[data-node="${id}"]`).getBoundingClientRect();
+    const x = side === 'left' ? r.left : side === 'right' ? r.right : r.left + r.width / 2, y = side === 'top' ? r.top : side === 'bottom' ? r.bottom : r.top + r.height / 2;
+    return {x: (x - sr.left) / k, y: (y - sr.top) / k}; };
+  const conns = [['figma','bottom','claude','top','v'],['sheet','bottom','claude','top','v'],['claude','bottom','expo','top','v'],['expo','bottom','expogo','top','v'],['expogo','right','phone','left','h'],['phone','top','claude','right','loop']];
+  const PAL = ['#65A0FE','#4073CC','#FF9E7D','#E57E73','#72B172','#B2D4FF'], reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let html = '';
+  conns.forEach(([f, fs, t, ts, kind], n) => {
+    const a = at(f, fs), b = at(t, ts); let d;
+    if (kind === 'loop'){ const q = 90; d = `M${a.x} ${a.y} C${a.x} ${a.y - 40} ${b.x + q * 2} ${b.y} ${b.x} ${b.y}`; }
+    else if (kind === 'h'){ const dx = Math.max((b.x - a.x) * .5, 40); d = `M${a.x} ${a.y} C${a.x + dx} ${a.y} ${b.x - dx} ${b.y} ${b.x} ${b.y}`; }
+    else { const my = (a.y + b.y) / 2; d = `M${a.x} ${a.y} C${a.x} ${my} ${b.x} ${my} ${b.x} ${b.y}`; }
+    html += `<path id="lp${n}" d="${d}"/>`;
+    if (reduce) return;
+    [PAL[n % 6], PAL[(n + 3) % 6]].forEach((col, j) => { html += `<circle r="5" fill="${col}"><animateMotion dur="${4 + n % 3}s" begin="${-j * 2}s" repeatCount="indefinite"><mpath href="#lp${n}"/></animateMotion></circle>`; });
+  });
+  loop.innerHTML = html;
+}
+addEventListener('resize', drawLoop); document.fonts.ready.then(drawLoop);
 let x0 = null;
 addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, {passive: true});
 addEventListener('touchend', e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) show(i + (dx < 0 ? 1 : -1)); x0 = null; });
