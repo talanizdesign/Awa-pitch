@@ -90,8 +90,9 @@ b{font-weight:600}
 .pill{display:inline-block;font-weight:700;font-size:24px;padding:6px 18px;border-radius:128px;background:var(--navy);color:#fff;margin-right:10px;vertical-align:3px}
 
 /* 6 what works, what doesn't */
-.s-edges h2{margin-bottom:48px}
-.wd{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.s-edges{padding-top:56px;padding-bottom:56px}
+.s-edges h2{margin-bottom:32px;font-size:60px}
+.wd{display:grid;grid-template-columns:1.9fr 1fr 1fr;gap:24px;align-items:stretch}
 .wd .col{border-radius:28px;padding:36px 36px}
 .wd .g{background:#E3F0E1}.wd .c{background:#FBE3DF}.wd .b{background:#E4EEFF}
 .wd .hd{font-weight:700;font-size:40px;margin-bottom:22px}
@@ -100,6 +101,11 @@ b{font-weight:600}
 .wd li{font-size:30px;line-height:1.3;padding-left:40px;position:relative;margin-bottom:22px}
 .wd li::before{content:"";position:absolute;left:0;top:14px;width:18px;height:18px;border-radius:50%}
 .wd .g li::before{background:var(--green)}.wd .c li::before{background:var(--coral)}.wd .b li::before{background:var(--blue5)}
+.wd .sub{font-weight:600;font-size:28px;margin:-10px 0 18px}
+.wd .g li{font-size:24px;line-height:1.3;margin-bottom:14px;padding-left:30px}
+.wd .g li::before{width:14px;height:14px;top:9px}
+.wd .g li b{font-weight:700}
+.wd .res{font-size:24px;font-weight:600;margin-top:16px;padding-top:16px;border-top:2px solid rgba(78,138,78,.25)}
 
 /* 5 ask */
 .s-ask h2{font-size:72px}
