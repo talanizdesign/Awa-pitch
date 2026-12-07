@@ -28,7 +28,10 @@ b{font-weight:600}
 .s-hook .mark{width:280px;height:280px;margin-bottom:24px}
 .s-hook h1{font-weight:700;font-size:380px;line-height:.9;letter-spacing:-.04em}
 
-/* 2 demo */
+/* 2 what Awa does */
+.s-what h2{font-size:96px;line-height:1.1;max-width:1360px}
+
+/* 3 demo */
 .s-demo{flex-direction:row;align-items:center;justify-content:space-between;gap:80px;padding-top:40px;padding-bottom:40px}
 .demo-copy{flex:1}
 .demo-copy h2{margin-bottom:48px}
