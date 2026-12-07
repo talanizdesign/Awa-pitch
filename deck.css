@@ -32,7 +32,7 @@ b{font-weight:600}
 .s-what h2{font-size:96px;line-height:1.1;max-width:1360px}
 
 /* 3 demo */
-.s-demo{flex-direction:row;align-items:center;justify-content:space-between;gap:80px;padding-top:40px;padding-bottom:40px}
+.s-demo{padding-right:560px}
 .demo-copy{flex:1}
 .demo-copy h2{margin-bottom:48px}
 .steps-v{list-style:none;margin:0;padding:0}
@@ -40,17 +40,18 @@ b{font-weight:600}
 .steps-v h3{font-weight:700;font-size:46px}
 .steps-v p{margin-top:4px;font-size:30px}
 .note{margin-top:12px;font-size:26px;color:var(--ink2)}
-.phone{flex:none;width:384px;background:#0c0c0c;border-radius:62px;padding:12px;box-shadow:0 0 0 2px #2c2c2e,0 40px 80px -36px rgba(0,0,0,.5)}
-.phone__screen{position:relative;width:360px;height:783px;border-radius:50px;overflow:hidden;background:#fff}
-.phone__app{position:absolute;left:0;top:0;width:402px;height:874px;transform:scale(.8955);transform-origin:0 0;background:#fff}
+.phone{position:absolute;z-index:2;opacity:0;visibility:hidden;transition:opacity .45s ease,visibility 0s linear .45s;right:120px;top:72px;width:360px;background:#0c0c0c;border-radius:58px;padding:11px;box-shadow:0 0 0 2px #2c2c2e,0 40px 80px -36px rgba(0,0,0,.5)}
+.phone.on{opacity:1;visibility:visible;transition:opacity .45s ease}
+.phone__screen{position:relative;width:338px;height:735px;border-radius:47px;overflow:hidden;background:#fff}
+.phone__app{position:absolute;left:0;top:0;width:402px;height:874px;transform:scale(.8408);transform-origin:0 0;background:#fff}
 .phone__frame{width:100%;height:100%;border:0;display:block;background:#fff}
 .phone__status{position:absolute;inset:0 0 auto 0;height:54px;pointer-events:none;color:#120f0d;font:600 17px/1 -apple-system,"SF Pro Text",system-ui,sans-serif}
 .phone__time{position:absolute;left:0;width:132px;top:21px;text-align:center}
 .phone__island{position:absolute;top:11px;left:50%;width:126px;height:37px;margin-left:-63px;border-radius:999px;background:#000}
 
 /* 4 build: the loop from the portfolio, tools on the left, the live app on the right */
-.s-build{flex-direction:row;align-items:center;justify-content:space-between;gap:60px;padding-top:36px;padding-bottom:36px}
-.loop{position:absolute;inset:0;width:1600px;height:900px;pointer-events:none;overflow:visible}
+.s-build{padding-top:36px;padding-bottom:36px;padding-right:540px}
+.loop{z-index:1;position:absolute;inset:0;width:1600px;height:900px;pointer-events:none;overflow:visible}
 .loop path{fill:none;stroke:rgba(31,64,128,.22);stroke-width:2}
 .build-left{position:relative;flex:1;max-width:900px}
 .build-left h2{font-size:64px}
@@ -60,13 +61,10 @@ b{font-weight:600}
 .stack{display:grid;grid-template-columns:1fr 1fr;gap:34px 18px;max-width:600px;margin:34px 0 0 60px}
 .lnode{grid-column:1/-1;justify-self:center;width:340px;background:#fff;border:1.5px solid rgba(31,64,128,.16);border-radius:18px;padding:14px 18px;text-align:center}
 .lnode.in{grid-column:auto;width:100%;max-width:270px}
-.lnode[data-node="figma"]{justify-self:end}.lnode[data-node="sheet"]{justify-self:start}
+.lnode[data-node="figma"],.lnode[data-node="expo"]{justify-self:end}.lnode[data-node="sheet"],.lnode[data-node="supa"]{justify-self:start}
 .lnode.hub{border:2px solid var(--navy);box-shadow:0 14px 34px -22px rgba(0,0,0,.5)}
 .lnode b{display:block;font-weight:600;font-size:25px}
 .lnode span{display:block;font-size:19px;color:var(--ink2);margin-top:3px}
-.phone.sm{position:relative;width:360px;padding:11px;border-radius:58px}
-.phone.sm .phone__screen{width:338px;height:735px;border-radius:47px}
-.phone.sm .phone__app{transform:scale(.8408)}
 
 /* 4 traction */
 .cols{display:grid;grid-template-columns:1fr 1fr;gap:40px}

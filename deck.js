@@ -25,6 +25,7 @@ let i = Math.min(slides.length - 1, Math.max(0, (parseInt(location.hash.slice(1)
 function show(k){
   i = Math.max(0, Math.min(slides.length - 1, k));
   slides.forEach((s, j) => { s.classList.toggle('on', j === i); s.setAttribute('aria-hidden', j !== i); });
+  document.getElementById('phone').classList.toggle('on', slides[i].hasAttribute('data-phone'));
   document.body.classList.toggle('dark', slides[i].classList.contains('s-dark'));
   document.getElementById('progress').style.width = ((i + 1) / slides.length * 100) + '%';
   document.getElementById('count').textContent = `${i + 1} / ${slides.length}`;
@@ -52,10 +53,10 @@ const loop = document.querySelector('.loop');
 function drawLoop(){
   if (!loop) return;
   const slide = loop.closest('.slide'), sr = slide.getBoundingClientRect(), k = sr.width / 1600;
-  const at = (id, side) => { const r = slide.querySelector(`[data-node="${id}"]`).getBoundingClientRect();
+  const at = (id, side) => { const r = document.querySelector(`[data-node="${id}"]`).getBoundingClientRect();
     const x = side === 'left' ? r.left : side === 'right' ? r.right : r.left + r.width / 2, y = side === 'top' ? r.top : side === 'bottom' ? r.bottom : r.top + r.height / 2;
     return {x: (x - sr.left) / k, y: (y - sr.top) / k}; };
-  const conns = [['figma','bottom','claude','top','v'],['sheet','bottom','claude','top','v'],['claude','bottom','expo','top','v'],['expo','bottom','expogo','top','v'],['expogo','right','phone','left','h'],['phone','top','claude','right','loop']];
+  const conns = [['figma','bottom','claude','top','v'],['sheet','bottom','claude','top','v'],['claude','bottom','expo','top','v'],['claude','bottom','supa','top','v'],['expo','bottom','eas','top','v'],['supa','bottom','eas','top','v'],['eas','right','phone','left','h'],['phone','top','claude','right','loop']];
   const PAL = ['#65A0FE','#4073CC','#FF9E7D','#E57E73','#72B172','#B2D4FF'], reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   let html = '';
   conns.forEach(([f, fs, t, ts, kind], n) => {

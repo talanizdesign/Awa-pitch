@@ -23,7 +23,7 @@
   </section>
 
   <!-- 3 · Live demo -->
-  <section class="slide s-demo" aria-label="Live demo" data-noclick>
+  <section class="slide s-demo" aria-label="Live demo" data-noclick data-phone>
     <div class="demo-copy">
       <p class="kicker">Live demo</p>
       <h2>How Awa works</h2>
@@ -34,37 +34,22 @@
       </ol>
       <p class="note">No reminders. No streaks. Your logs are yours, stored in the EU.</p>
     </div>
-    <div class="phone">
-      <div class="phone__screen">
-        <div class="phone__app">
-          <iframe class="phone__frame" title="Awa, the live app" data-src="https://talanizdesign.github.io/portfolio/awa-app/"></iframe>
-          <div class="phone__status" aria-hidden="true"><span class="phone__time">9:41</span><span class="phone__island"></span></div>
-        </div>
-      </div>
-    </div>
   </section>
 
   <!-- 3 · Stack and workflow -->
-  <section class="slide s-build" aria-label="How it's built" data-noclick>
+  <section class="slide s-build" aria-label="How it's built" data-noclick data-phone>
     <svg class="loop" viewBox="0 0 1600 900" aria-hidden="true"></svg>
     <div class="build-left">
       <h2>How it's built</h2>
-      <p class="intro">Figma and a copy spreadsheet feed Claude Code, which writes the Expo / React Native app and tests it in the simulator. It runs on my iPhone, and using the real app feeds the next loop.</p>
+      <p class="intro">Figma and a copy spreadsheet feed Claude Code, which writes the Expo / React Native app and the Supabase backend. EAS sends each build to TestFlight, so it runs on my iPhone, and using the real app feeds the next loop.</p>
       <p class="time"><span class="pill">5 months</span></p>
       <div class="stack">
         <div class="lnode in" data-node="figma"><b>Figma</b><span>Screens, motion, tokens</span></div>
         <div class="lnode in" data-node="sheet"><b>Content Source</b><span>Emotions &amp; copy</span></div>
         <div class="lnode hub" data-node="claude"><b>Claude Code</b><span>Reads Figma, writes code, tests</span></div>
-        <div class="lnode" data-node="expo"><b>Expo · React Native</b><span>Awa app code</span></div>
-        <div class="lnode" data-node="expogo"><b>Expo Go · iOS Simulator</b><span>Run &amp; test the app</span></div>
-      </div>
-    </div>
-    <div class="phone sm" data-node="phone">
-      <div class="phone__screen">
-        <div class="phone__app">
-          <iframe class="phone__frame" title="Awa, the live app" data-src="https://talanizdesign.github.io/portfolio/awa-app/"></iframe>
-          <div class="phone__status" aria-hidden="true"><span class="phone__time">9:41</span><span class="phone__island"></span></div>
-        </div>
+        <div class="lnode in" data-node="expo"><b>Expo · React Native</b><span>Awa app code</span></div>
+        <div class="lnode in" data-node="supa"><b>Supabase</b><span>Data, stored in the EU</span></div>
+        <div class="lnode" data-node="eas"><b>EAS · TestFlight</b><span>Builds and ships to iPhone</span></div>
       </div>
     </div>
   </section>
@@ -102,6 +87,16 @@
     </div>
     <p class="thanks">Feedback: hello@getawa.app · Thank you · Teresa Alaniz</p>
   </section>
+
+  <!-- One phone for the demo and the build slides: it stays still while the slide changes around it -->
+  <div class="phone" data-node="phone" id="phone">
+    <div class="phone__screen">
+      <div class="phone__app">
+        <iframe class="phone__frame" title="Awa, the live app" data-src="https://talanizdesign.github.io/portfolio/awa-app/"></iframe>
+        <div class="phone__status" aria-hidden="true"><span class="phone__time">9:41</span><span class="phone__island"></span></div>
+      </div>
+    </div>
+  </div>
 
 </main>
 
