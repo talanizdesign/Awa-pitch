@@ -1,0 +1,25 @@
+/* Glass, as on getawa.app: original white-to-blue background, glass cards, navy first and last slides */
+.aura{position:fixed;inset:0;z-index:0;pointer-events:none;background:linear-gradient(180deg,#fff 0%,#fff 35%,#65A0FE 135%);transition:opacity .6s ease}
+.aura-dark{position:fixed;inset:0;z-index:0;pointer-events:none;background:linear-gradient(180deg,#1F4080 0%,#1F4080 45%,#2E5AA8 140%);opacity:0;transition:opacity .6s ease}
+body.dark .aura-dark{opacity:1}
+.stage{z-index:1}
+.lnode,.arch .box,.side .chip,.v,.qr-card{
+  background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.9);
+  -webkit-backdrop-filter:blur(22px) saturate(150%);backdrop-filter:blur(22px) saturate(150%);
+  box-shadow:0 12px 40px rgba(31,64,128,.1),inset 0 1px 0 rgba(255,255,255,.95)}
+.lnode.hub,.arch .box.hub{border:2px solid var(--navy)}
+.v.g{background:rgba(227,240,225,.75)}.v.c{background:rgba(251,227,223,.75)}
+.s-what em{font-style:normal;color:#5B7D60}
+.s-demo .steps-v,.s-traction .tr-grid>div:first-child{border-radius:32px;background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.9);-webkit-backdrop-filter:blur(22px) saturate(150%);backdrop-filter:blur(22px) saturate(150%);box-shadow:0 12px 40px rgba(31,64,128,.1),inset 0 1px 0 rgba(255,255,255,.95)}
+.s-demo .steps-v{padding:40px 44px 8px}.s-demo .note{margin-top:24px}
+.s-traction .tr-grid{grid-template-columns:470px 1fr;gap:64px;align-items:center}
+.s-traction .tr-grid>div:first-child{padding:22px 34px 18px}
+.s-traction .nums div{padding:8px 0}
+.s-traction .seeds{height:250px;margin-top:0}
+.s-dark,.s-dark h1,.s-dark h2{color:#fff}
+.s-dark .meta,.s-dark figcaption span,.s-dark .thanks{color:rgba(255,255,255,.82)}
+body.dark .bar{background:rgba(255,255,255,.15)}body.dark .bar span{background:#fff}
+body.dark .count{color:rgba(255,255,255,.7)}
+.s-dark .qr-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);box-shadow:0 20px 60px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.16)}
+.s-ask .codes{gap:40px}
+.s-ask .qr-card{border-radius:32px;padding:28px 40px 28px 28px}

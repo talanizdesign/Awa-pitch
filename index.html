@@ -6,13 +6,15 @@
 <title>Awa · Pitch · Teresa Alaniz</title>
 <meta name="description" content="Awa: how do your apps make you feel? A 5-minute pitch by Teresa Alaniz.">
 <link rel="icon" href="favicon.png">
-<link rel="stylesheet" href="deck.css?v=4">
+<link rel="stylesheet" href="deck.css?v=5">
+<link rel="stylesheet" href="glass.css?v=1">
 </head>
 <body>
+<div class="aura" aria-hidden="true"></div><div class="aura-dark" aria-hidden="true"></div>
 <main class="stage" id="stage" aria-live="polite">
 
   <!-- 1 · Hook -->
-  <section class="slide s-hook" aria-label="Awa">
+  <section class="slide s-hook s-dark" aria-label="Awa">
     <svg class="mark" viewBox="207 59 610 610" aria-hidden="true"><use href="#awa-mark"/></svg>
     <h1>Awa</h1>
     <p class="meta">Teresa Alaniz · Vibe Coding Amsterdam pitch night · 9 December 2026</p>
@@ -20,7 +22,7 @@
 
   <!-- 2 · What Awa does -->
   <section class="slide s-what" aria-label="What Awa does">
-    <h2>Awa helps people notice how the apps they use make them feel, including the ones they pay for.</h2>
+    <h2>Awa helps people notice how the apps they use make them <em>feel</em>, including the ones they pay for.</h2>
   </section>
 
   <!-- 3 · Live demo -->
@@ -41,9 +43,7 @@
   <section class="slide s-build" aria-label="How it's built" data-noclick data-phone>
     <svg class="loop" viewBox="0 0 1600 900" aria-hidden="true"></svg>
     <div class="build-left">
-      <h2>How it's built</h2>
-      <p class="intro">Figma and a copy spreadsheet feed Claude Code, which writes the Expo / React Native app and the Supabase backend. EAS sends each build to TestFlight, so it runs on my iPhone, and using the real app feeds the next loop.</p>
-      <p class="time"><span class="pill">5 months</span></p>
+      <h2>How it's built <span class="pill">5 months</span></h2>
       <div class="stack">
         <div class="lnode in" data-node="figma"><b>Figma</b><span>Screens, motion, tokens</span></div>
         <div class="lnode in" data-node="sheet"><b>Content Source</b><span>Emotions &amp; copy</span></div>
@@ -126,11 +126,11 @@
   </section>
 
   <!-- 8 · Ask -->
-  <section class="slide s-ask" aria-label="Test Awa">
+  <section class="slide s-ask s-dark" aria-label="Test Awa">
     <h2>Test Awa and tell me how it feels.</h2>
     <div class="codes">
-      <figure><div class="qr" data-link="testflight"></div><figcaption><b>Try Awa on iPhone</b><span>TestFlight beta</span></figcaption></figure>
-      <figure><div class="qr" data-link="site"></div><figcaption><b>Join the waiting list</b><span>getawa.app</span></figcaption></figure>
+      <figure class="qr-card"><div class="qr" data-link="testflight"></div><figcaption><b>Try Awa on iPhone</b><span>TestFlight beta</span></figcaption></figure>
+      <figure class="qr-card"><div class="qr" data-link="site"></div><figcaption><b>Join the waiting list</b><span>getawa.app</span></figcaption></figure>
     </div>
     <p class="thanks">Feedback: hello@getawa.app · Thank you · Teresa Alaniz</p>
   </section>
@@ -152,6 +152,6 @@
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="awa-mark"><g stroke="#D6CFC7" stroke-linecap="round"><path d="M512 247.2V97.2" stroke-width="3"/><path d="M559.15 282.35L629.875 159.875" stroke-width="3.45"/><path d="M593.65 316.85L743.035 230.6" stroke-width="3.45"/><path d="M606.3 364H729.3" stroke-width="3"/><path d="M593.65 411.15L743.035 497.4" stroke-width="3.45"/><path d="M559.15 445.65L629.875 568.125" stroke-width="3.45"/><path d="M512 458.3V608.3" stroke-width="3"/><path d="M464.85 445.65L394.125 568.125" stroke-width="3.45"/><path d="M430.35 411.15L280.965 497.4" stroke-width="3.45"/><path d="M399.25 364H276.25" stroke-width="3"/><path d="M430.35 316.85L280.965 230.6" stroke-width="3.45"/><path d="M464.85 282.35L394.125 159.875" stroke-width="3.45"/></g><circle cx="512" cy="97.2" r="32.2" fill="#72B172"/><circle cx="629.875" cy="159.875" r="25.3" fill="#FF9E7D"/><circle cx="743.035" cy="230.6" r="25.3" fill="#5B7D60"/><circle cx="747.75" cy="364" r="32.2" fill="#65A0FE"/><circle cx="743.035" cy="497.4" r="25.3" fill="#E67E73"/><circle cx="629.875" cy="568.125" r="25.3" fill="#72B172"/><circle cx="512" cy="630.8" r="32.2" fill="#FF9E7D"/><circle cx="394.125" cy="568.125" r="25.3" fill="#5B7D60"/><circle cx="280.965" cy="497.4" r="25.3" fill="#E67E73"/><circle cx="276.25" cy="364" r="32.2" fill="#72B172"/><circle cx="280.965" cy="230.6" r="25.3" fill="#65A0FE"/><circle cx="394.125" cy="159.875" r="25.3" fill="#FF9E7D"/></g></defs></svg>
 
-<script type="module" src="deck.js?v=3"></script>
+<script type="module" src="deck.js?v=4"></script>
 </body>
 </html>
