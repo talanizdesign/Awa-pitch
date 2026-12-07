@@ -23,13 +23,10 @@ b{font-weight:600}
 .big{font-weight:700;font-size:56px;line-height:1.1}
 .n{display:inline-flex;flex:none;width:56px;height:56px;border-radius:50%;background:var(--navy);color:#fff;font-weight:700;font-size:30px;align-items:center;justify-content:center}
 
-/* 1 hook */
-.hook-head{display:flex;align-items:center;gap:28px;margin-bottom:56px}
-.mark{width:120px;height:120px}
-.hook-head h1{font-weight:700;font-size:110px;line-height:1;letter-spacing:-.04em}
-.s-hook h2{max-width:1300px}
-.s-hook .lead{margin-top:32px;max-width:1250px}
-.s-hook .meta{margin-top:56px;font-size:24px;color:var(--ink2)}
+/* 1 hook: the logo on top, Awa in big */
+.s-hook{align-items:center;justify-content:center;text-align:center}
+.s-hook .mark{width:300px;height:300px;margin-bottom:40px}
+.s-hook h1{font-weight:700;font-size:260px;line-height:.9;letter-spacing:-.04em}
 
 /* 2 demo */
 .s-demo{flex-direction:row;align-items:center;justify-content:space-between;gap:80px;padding-top:40px;padding-bottom:40px}
