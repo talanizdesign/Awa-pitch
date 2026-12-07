@@ -71,10 +71,10 @@ b{font-weight:600}
 .nums div{border-bottom:2px solid rgba(31,64,128,.14);padding:14px 0}
 .nums b{font-weight:700;font-size:72px;line-height:1}
 .nums span{font-size:28px;margin-left:14px}
-.spark{display:flex;align-items:flex-end;gap:10px;height:60px;margin-top:26px}
-.spark i{width:40px;background:var(--blue7);border-radius:6px 6px 2px 2px}
-.spark i.now{background:var(--blue3)}
-.cap{font-size:22px;margin-top:10px;color:var(--ink2)}
+.seeds{display:block;width:400px;height:290px;margin-top:10px}
+.sv-n{font:700 22px B;fill:#1F4080}
+.sv-l{font:400 18px B;fill:rgba(31,64,128,.78)}
+.cap{font-size:22px;margin-top:4px;color:var(--ink2)}
 .s-traction h2{font-size:64px;margin:0 0 36px}
 .verdicts{display:grid;grid-template-columns:1fr 1fr;gap:28px}
 .v{border-radius:28px;padding:36px 40px}
