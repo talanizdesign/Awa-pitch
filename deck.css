@@ -25,8 +25,8 @@ b{font-weight:600}
 
 /* 1 hook: the logo on top, Awa in big */
 .s-hook{align-items:center;justify-content:center;text-align:center}
-.s-hook .mark{width:300px;height:300px;margin-bottom:40px}
-.s-hook h1{font-weight:700;font-size:260px;line-height:.9;letter-spacing:-.04em}
+.s-hook .mark{width:280px;height:280px;margin-bottom:24px}
+.s-hook h1{font-weight:700;font-size:380px;line-height:.9;letter-spacing:-.04em}
 
 /* 2 demo */
 .s-demo{flex-direction:row;align-items:center;justify-content:space-between;gap:80px;padding-top:40px;padding-bottom:40px}
