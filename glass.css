@@ -79,3 +79,6 @@ body.dark .count{color:rgba(255,255,255,.7)}
 .cv-foot{margin-top:22px}
 .s-traction .uses{margin-top:28px}
 .slide.s-traction{padding-right:80px}
+/* 8: title higher, clear of the seeds */
+.s-ask h2{top:-64px}
+.s-ask .ask-cards{margin-top:0}
