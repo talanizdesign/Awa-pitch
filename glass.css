@@ -68,3 +68,15 @@ body.dark .count{color:rgba(255,255,255,.7)}
 .cview .pct.b{color:var(--blue7)}
 .cview .t{font-weight:600}.cview .t2{font-size:20px;color:var(--ink2);margin-top:2px}
 .cv-cmp{margin:10px 0 12px;padding-bottom:12px}
+/* 5: roomier numbers card */
+.slide.s-traction{padding-left:80px;padding-right:80px}
+.s-traction .tr-grid{grid-template-columns:540px 1fr;gap:60px}
+.s-traction .tr-grid>div:first-child{padding:34px 48px 30px}
+.s-traction .tr-grid>div:first-child .kicker{margin-bottom:18px}
+.s-traction .nums div{padding:12px 0}
+.s-traction .nums span{font-size:30px;margin-left:16px}
+.s-traction .seeds{width:100%;height:240px;margin-top:22px}
+.s-traction .cap{margin-top:8px}
+.s-traction .tr-grid>div:first-child{padding:28px 48px 24px}
+.s-traction .nums div{padding:9px 0}
+.s-traction .seeds{height:215px;margin-top:18px}
