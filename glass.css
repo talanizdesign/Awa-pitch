@@ -48,3 +48,16 @@ body.dark .count{color:rgba(255,255,255,.7)}
 .ask-card h3{font-size:40px;font-weight:700;color:#fff;margin:4px 0 26px}
 .ask-card .qr{width:250px;height:250px;padding:16px}
 .s-ask .thanks{position:relative;z-index:2;margin-top:36px;font-size:26px}
+
+/* 5: example of the company view */
+.cview{background:rgba(255,255,255,.62);backdrop-filter:blur(22px) saturate(150%);-webkit-backdrop-filter:blur(22px) saturate(150%);border:1.5px solid rgba(255,255,255,.9);border-radius:28px;padding:26px 34px 24px;box-shadow:0 24px 50px -34px rgba(31,64,128,.45)}
+.cv-top{display:flex;justify-content:space-between;align-items:center;font-size:24px;font-weight:600;color:var(--blue7)}
+.cv-top .ex{font-size:20px;font-weight:600;color:var(--navy);background:#E3ECFB;padding:4px 16px;border-radius:128px}
+.cv-cmp{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:14px 0 16px;padding-bottom:16px;border-bottom:1.5px solid rgba(31,64,128,.14)}
+.cv-l{font-size:26px;font-weight:600}
+.cview .pct{font-weight:700;font-size:88px;line-height:1;margin-top:8px}
+.cview .pct.c{color:#C2584D}.cview .pct.g{color:#4E8A4E}
+.cview .t{font-size:24px;margin-top:4px}
+.cv-row{font-size:26px;line-height:1.35;margin-top:6px}.cv-row b{font-weight:700}
+.cv-foot{font-size:22px;color:var(--ink2);margin-top:14px}
+.s-traction .uses{margin-top:20px}.s-traction .uses p{font-size:26px;margin-bottom:6px}
