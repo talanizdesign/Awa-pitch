@@ -143,3 +143,4 @@ figcaption span{display:block;font-size:30px;margin-top:8px;color:var(--ink2)}
 .bar{position:fixed;left:0;right:0;bottom:0;height:5px;background:rgba(31,64,128,.12)}
 .bar span{display:block;height:100%;background:var(--navy);width:0;transition:width .3s}
 .count{position:fixed;right:20px;bottom:14px;margin:0;font-size:16px;font-weight:600;color:rgba(31,64,128,.55)}
+.s-new .pipe{margin-bottom:44px}
