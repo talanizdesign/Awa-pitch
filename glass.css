@@ -65,3 +65,6 @@ body.dark .count{color:rgba(255,255,255,.7)}
 .cv-top{font-size:21px;gap:16px}.cv-top .ex{font-size:18px;white-space:nowrap}
 .cview .t{font-size:22px}.cv-l{font-size:25px}
 .cv-row{font-size:23px}.cv-foot{font-size:20px}
+.cview .pct.b{color:var(--blue7)}
+.cview .t{font-weight:600}.cview .t2{font-size:20px;color:var(--ink2);margin-top:2px}
+.cv-cmp{margin:10px 0 12px;padding-bottom:12px}
