@@ -23,7 +23,10 @@ document.querySelectorAll('.qr').forEach(el => {
 const slides = [...document.querySelectorAll('.slide')], stage = document.getElementById('stage');
 let i = Math.min(slides.length - 1, Math.max(0, (parseInt(location.hash.slice(1)) || 1) - 1));
 function show(k){
+  const was = slides[i];
   i = Math.max(0, Math.min(slides.length - 1, k));
+  // arriving on the demo slide restarts the app from its first screen, with its opening animation
+  if (was !== slides[i] && slides[i].classList.contains('s-demo')) document.querySelectorAll('#phone iframe[data-src]').forEach(f => { f.src = 'about:blank'; f.src = f.dataset.src; });
   slides.forEach((s, j) => { s.classList.toggle('on', j === i); s.setAttribute('aria-hidden', j !== i); });
   document.getElementById('phone').classList.toggle('on', slides[i].hasAttribute('data-phone'));
   document.body.classList.toggle('dark', slides[i].classList.contains('s-dark'));
