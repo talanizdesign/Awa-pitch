@@ -165,3 +165,12 @@ figcaption span{display:block;font-size:30px;margin-top:8px;color:var(--ink2)}
 .s-traction .b{color:var(--blue7)}.s-traction i.b{background:var(--blue7)}
 .s-traction .g{color:#5E9E5E}.s-traction i.g{background:#5E9E5E}
 .tw-priv{margin-top:auto;font-size:21px;color:var(--ink2)}
+
+/* 6 right side: the basics before the UI */
+.d-t{font-size:30px;line-height:1.35;margin:-12px 0 30px}
+.d-k{font-size:22px;font-weight:600;color:var(--ink2);margin-bottom:14px}
+.d-st{list-style:none;margin:0;padding:0}
+.d-st li{display:flex;align-items:center;gap:18px;font-size:30px;font-weight:600;padding:12px 0;border-bottom:1.5px solid rgba(194,88,77,.18)}
+.d-st li:last-child{border-bottom:0}
+.d-st span{flex:none;width:44px;height:44px;border-radius:50%;background:#fff;color:#C2584D;font-weight:700;font-size:22px;display:flex;align-items:center;justify-content:center;border:2px solid rgba(194,88,77,.4)}
+.d-st li.ai span{background:var(--navy);color:#fff;border-color:var(--navy)}
