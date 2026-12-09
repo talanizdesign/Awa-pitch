@@ -144,3 +144,24 @@ figcaption span{display:block;font-size:30px;margin-top:8px;color:var(--ink2)}
 .bar span{display:block;height:100%;background:var(--navy);width:0;transition:width .3s}
 .count{position:fixed;right:20px;bottom:14px;margin:0;font-size:16px;font-weight:600;color:rgba(31,64,128,.55)}
 .s-new .pipe{margin-bottom:44px}
+
+/* 5 three weeks of testing: numbers on top, then one example on a 0-100 line */
+.slide.s-traction{justify-content:flex-start;padding-top:80px;padding-right:120px}
+.s-traction h2{font-size:72px;white-space:normal}
+.tw-stats{display:flex;gap:80px;margin-top:30px}
+.tw-stats b{display:block;font-size:80px;font-weight:700;line-height:1;letter-spacing:-.02em}
+.tw-stats span{font-size:26px;color:var(--ink2)}
+.tw-sec{margin-top:52px;padding-top:32px;border-top:1.5px solid rgba(31,64,128,.14)}
+.tw-sec h3{font-size:34px;font-weight:700}.tw-sec h3 em{font-style:normal;font-weight:400;color:var(--ink2)}
+.tw-cap{font-size:22px;font-weight:600;color:var(--blue7);margin-top:6px}
+.tw-track{position:relative;height:4px;background:rgba(31,64,128,.15);border-radius:4px;margin-top:120px}
+.tw-mk{position:absolute;top:-14px;transform:translateX(-50%)}
+.tw-mk i{display:block;width:32px;height:32px;border-radius:50%}
+.tw-mk .tw-v{position:absolute;bottom:46px;left:50%;transform:translateX(-50%);font-size:84px;font-weight:700;letter-spacing:-.04em;line-height:1}
+.tw-ends{display:flex;justify-content:space-between;font-size:18px;color:var(--ink2);margin-top:14px}
+.tw-leg{display:grid;grid-template-columns:1fr 1fr;gap:60px;margin-top:20px}
+.tw-leg p{font-size:28px;font-weight:600}.tw-leg p i{display:inline-block;width:16px;height:16px;border-radius:50%;margin-right:12px}
+.tw-leg span{display:block;font-size:24px;color:var(--ink2);margin:4px 0 0 28px}
+.s-traction .b{color:var(--blue7)}.s-traction i.b{background:var(--blue7)}
+.s-traction .g{color:#5E9E5E}.s-traction i.g{background:#5E9E5E}
+.tw-priv{margin-top:auto;font-size:21px;color:var(--ink2)}
